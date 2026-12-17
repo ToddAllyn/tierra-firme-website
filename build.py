@@ -618,8 +618,8 @@ LANES = [
 LANE = {l['id']: l for l in LANES}
 
 # Event: Tierra Firme Investor Lab, Bogotá. Dates and seat count come from the 2027 Investor Lab draft.
-EVENT = dict(name='Tierra Firme Investor Lab', city='Bogotá and Medellín', start='2027-03-07', end='2027-03-12',
-             dates='7 to 12 March 2027', short='March 2027')
+EVENT = dict(name='Tierra Firme Investor Lab', city='Bogotá and Medellín', start='2027-03-11', end='2027-03-17',
+             dates='11 to 17 March 2027', short='March 2027')
 PRELIM = 'Preliminary. Dates, cities and sessions may change while we put the program together.'
 
 # Photos: Wikimedia Commons. Licenses read on each File: page on 2026-11-20. BY and BY-SA need the credit line.
@@ -787,9 +787,9 @@ def hero_preload(p):
 def itin_card(cta='colombia-2027.html#invite'):
     return f"""<aside class="itin-card" aria-label="Investor Lab 2027 at a glance">
    <div class="ic-top"><span>Investor Lab 2027</span><span class="pre">Preliminary</span></div>
-   <div class="ic-city"><span class="n">3</span><h3>Bogotá</h3><span class="d">Sun 7 to Wed 10 March, morning</span><p>Arrival, then the country, property and business.</p></div>
-   <div class="ic-city"><span class="n">2</span><h3>Medellín</h3><span class="d">Wed 10 evening to Fri 12 March</span><p>Field visits and culture, then the decision framework.</p></div>
-   <div class="ic-facts"><div><b>6 days</b><span>5 nights</span></div><div><b>Private</b><span>Exclusive group</span></div><div><b>3</b><span>Lanes</span></div></div>
+   <div class="ic-city"><span class="n">3</span><h3>Bogotá</h3><span class="d">Thu 11 to Sun 14 March, morning</span><p>Arrival, then the country and how business works here, with evenings in the capital.</p></div>
+   <div class="ic-city"><span class="n">2</span><h3>Medellín</h3><span class="d">Sun 14 afternoon to Tue 16 March</span><p>Commerce and innovation on the ground, Paisa culture, then the decision framework.</p></div>
+   <div class="ic-facts"><div><b>6 days</b><span>6 nights</span></div><div><b>Private</b><span>Exclusive group</span></div><div><b>3</b><span>Lanes</span></div></div>
    <a href="{cta}" class="btn btn-gold">Get the information sheet</a>
    <p class="fine">Dates, cities and sessions may change. Newsletter subscribers hear first.</p>
   </aside>"""
@@ -802,12 +802,12 @@ def city_tile(p, city, days, text, href):
 
 def cities_html():
     return ('<div class="cities">'
-            + city_tile('downtown', 'Bogotá', '3 days · 8 to 10 March, morning', 'The capital, where the rules are made: the central bank, the tax authority, notaries and ministries. Briefings on the country, property and business.', 'colombia-2027.html#itinerary')
-            + city_tile('medellin', 'Medellín', '2 days · 10 March evening to 12 March', "Colombia's second-largest city. Arrive Wednesday evening, then verified field visits and the decision framework before you fly home.", 'colombia-2027.html#itinerary')
+            + city_tile('downtown', 'Bogotá', '3 days · 11 to 14 March, morning', 'The capital, where the rules are made: the central bank, the tax authority, notaries and ministries. Briefings on the business environment, then the museums, food and Sunday Ciclovía.', 'colombia-2027.html#itinerary')
+            + city_tile('medellin', 'Medellín', '2 days · 14 March afternoon to 16 March', "Colombia's second-largest city. Arrive Sunday afternoon, then its commerce and innovation districts, Paisa culture and the decision framework before you fly home.", 'colombia-2027.html#itinerary')
             + '</div>')
 
 def event_strip():
-    return ('<div class="event-strip"><div><b>6 days</b><span>5 nights · 7 to 12 March 2027</span></div><div><b>3 lanes</b><span>Asset · Capital · Country</span></div>'
+    return ('<div class="event-strip"><div><b>6 days</b><span>6 nights · 11 to 17 March 2027</span></div><div><b>3 lanes</b><span>Asset · Capital · Country</span></div>'
             '<div><b>Exclusive</b><span>A private group of investors</span></div><div><b><a href="https://www.sovereo.com/deal-record" rel="noopener" style="color:inherit;text-decoration:none">US$46.0B</a></b><span>Business deals tracked by Sovereo</span></div></div>')
 
 LEGAL = ("Tierra Firme is educational content and seminars. Nothing here is investment, tax or legal advice, "
@@ -823,7 +823,7 @@ FAQ = [
      "Murphy D. Cheatham II (commercial real estate), Shawn Christopher Leamon (business and family capital) and Todd Allyn "
      "(research). Each runs an independent practice and teaches his own lane."),
     ("What is the Investor Lab 2027?",
-     "A preliminary six-day, five-night program in Colombia for an exclusive group of investors: three days in Bogotá and two in Medellín, 7 to 12 March 2027. Short boardroom briefings, verified field visits and cultural evenings. "
+     "A preliminary six-day program in Colombia for an exclusive group of investors: three days in Bogotá and two in Medellín, 11 to 17 March 2027, with departures on the 17th. It pairs a first-hand look at the business environment with Colombian culture: short boardroom briefings, verified field visits and cultural evenings. "
      "It is a seminar, not a sales event. Details go to newsletter subscribers first."),
     ("Who is Tierra Firme for?",
      "Individuals, families and family offices in the US, Canada and Europe who want to understand a market abroad before committing capital, "
@@ -986,7 +986,7 @@ def page(fname, title, desc, body, schema_extra=(), crumbs=None, preload=None, n
 <style>{CSS}</style>
 </head>
 <body>
-{banner}<div class="event-bar"><div class="container"><span class="pre">Preliminary</span><span><b>Investor Lab 2027</b><span class="eb-long"> · Bogotá 3 days · Medellín 2 days</span> · 7 to 12 March</span><a href="/colombia-2027#invite">Get the information sheet</a></div></div>
+{banner}<div class="event-bar"><div class="container"><span class="pre">Preliminary</span><span><b>Investor Lab 2027</b><span class="eb-long"> · Bogotá 3 days · Medellín 2 days</span> · 11 to 17 March</span><a href="/colombia-2027#invite">Get the information sheet</a></div></div>
 <header class="site-header">
  <div class="container nav-wrap">
   <a href="index.html" class="brand"><img src="/img/logo-header.webp" alt="Tierra Firme" width="120" height="56"></a>
@@ -1179,7 +1179,7 @@ HOME_FAQ = [
     ("What is Tierra Firme?",
      "A consortium of three practitioners in commercial real estate, business and family capital, and research. It produces a free show, sourced research and seminars for people placing capital across borders, starting with Latin America."),
     ("When and where is it?",
-     "Preliminary dates are 7 to 12 March 2027. Arrive Sunday in Bogotá; Medellín from Wednesday evening; depart Friday afternoon or Saturday morning, depending on flights."),
+     "Preliminary dates are 11 to 17 March 2027. Arrive Thursday in Bogotá; Medellín from Sunday afternoon; depart Wednesday 17 March."),
     ("How much does it cost?",
      "Pricing is to be announced. People on the list receive dates and pricing first, before anything is published."),
     ("Is anything sold during the week?",
@@ -1212,7 +1212,7 @@ index_body = f"""
    <div>
     <span class="kicker">Tierra Firme<span class="rule"></span>Investor Lab 2027 · By invitation · Preliminary</span>
     <h1>Six days in Bogotá and Medellín.</h1>
-    <p class="lede">March 2027. A private seminar for an exclusive group of people placing capital across borders, hosted by three practitioners who have done the work on the ground.</p>
+    <p class="lede">11 to 17 March 2027. A private seminar for an exclusive group of people placing capital across borders: how business really works in Colombia by day, and the country's culture by evening, hosted by three practitioners who have done the work on the ground.</p>
     <div class="btn-row" style="margin-top:26px"><a href="#invite" class="btn btn-gold">Get first access</a><a href="#trailer" class="btn btn-ghost">&#9654;&nbsp; Watch the film</a></div>
     <p class="hero-fine">{DISCLAIMER}</p>
    </div>
@@ -1505,54 +1505,54 @@ notfound_body = """
 
 from questions_data import QUESTIONS, UPDATED, UPDATED_TEXT
 # ---------- Bogotá 2027 Investor Lab ----------
-# PRELIMINARY. Six days, five nights: 3 days in Bogotá, 2 in Medellín.
-# Arrive Bogotá Sunday; Monday, Tuesday and Wednesday morning in Bogotá; fly to Medellín Wednesday afternoon
-# (the move may instead be Tuesday); Medellín from Wednesday evening;
-# Thursday and Friday in Medellín; depart Friday afternoon or Saturday morning depending on flights.
+# PRELIMINARY. Six days, six nights, 11 to 17 March 2027: 3 days in Bogotá, 2 in Medellín.
+# Arrive Bogotá Thursday 11; Friday and Saturday in Bogotá; Sunday morning in Bogotá (Ciclovía),
+# afternoon flight to Medellín; Monday and Tuesday in Medellín; depart Wednesday 17.
 # Format: short boardroom briefings, verified field visits, cultural evenings.
 # Each day: (city, lane id or None, title, weekday, date, [(label, text)]).
 PROGRAM = [
-    ('Bogotá', None, 'Arrival', 'Sunday', '7 March', [
-        ('Day', 'Arrive in Bogotá and settle in at the hotel.'),
-        ('Culture', 'Welcome reception.'),
+    ('Bogotá', None, 'Arrival', 'Thursday', '11 March', [
+        ('Day', 'Arrive in Bogotá and settle in at the hotel. Bogotá sits at 2,640 m, so the first day is kept light.'),
+        ('Culture', 'Welcome drinks with the hosts.'),
     ]),
-    ('Bogotá', 'research', 'The country', 'Monday', '8 March', [
-        ('Boardroom', 'Colombia in context: the economy, the political calendar, where policy is heading, and the peso.'),
-        ('Field study', 'Bogotá\'s financial and institutional districts.'),
-        ('Culture', 'An evening in Bogotá.'),
+    ('Bogotá', 'research', 'The business environment', 'Friday', '12 March', [
+        ('Boardroom', 'Colombia in context: the economy, the political calendar, where policy is heading, the peso, and how business gets done here.'),
+        ('Field study', 'Bogotá\'s financial and institutional districts, with Colombian practitioners.'),
+        ('Culture', 'La Candelaria, the colonial old town, then an opening dinner in one of the city\'s leading restaurants.'),
     ]),
-    ('Bogotá', 'cre', 'Property', 'Tuesday', '9 March', [
-        ('Boardroom', 'How property is valued, titled and managed in Colombia: propiedad horizontal and tax.'),
-        ('Field study', 'Two contrasting Bogotá districts: infrastructure, services and the signals a listing never shows.'),
-        ('Culture', 'An evening in Bogotá.'),
+    ('Bogotá', 'cre', 'Property and business on the ground', 'Saturday', '13 March', [
+        ('Boardroom', 'How property is titled, valued and held, and how a business is set up: entities, registering foreign investment and getting money home.'),
+        ('Field study', 'Two contrasting Bogotá districts and an operating business: the signals a listing never shows.'),
+        ('Culture', 'A night of Colombian food and music.'),
     ]),
-    ('Bogotá', 'capital', 'Business', 'Wednesday', '10 March · morning', [
-        ('Boardroom', 'Building and holding a business: entities, registering foreign investment and getting money home.'),
-        ('Field study', 'A Bogotá operator on site, then a short afternoon flight to Medellín. The move may be Tuesday instead.'),
+    ('Bogotá', None, 'Sunday in Bogotá, then Medellín', 'Sunday', '14 March', [
+        ('Culture', 'An optional morning on the Ciclovía, when the city closes its main avenues to cars.'),
+        ('Day', 'Afternoon flight to Medellín, about one hour.'),
     ]),
-    ('Medellín', None, 'Arrival in Medellín', 'Wednesday', '10 March · evening', [
-        ('Culture', 'Check in, then an evening in Medellín.'),
+    ('Medellín', None, 'Arrival in Medellín', 'Sunday', '14 March · evening', [
+        ('Culture', 'Check in, an introduction to the city, then dinner in El Poblado.'),
     ]),
-    ('Medellín', None, 'Commerce on the ground', 'Thursday', '11 March', [
-        ('Boardroom', 'Medellín in context: commerce, investment and the city\'s growth.'),
-        ('Field study', 'Verified visits to districts, operators and sites across the city.'),
-        ('Culture', 'An evening in Medellín.'),
+    ('Medellín', None, 'Commerce and innovation', 'Monday', '15 March', [
+        ('Boardroom', 'Medellín in context: commerce, innovation and the city\'s rebuilding, and what the peso means for a dollar investor.'),
+        ('Field study', 'Verified visits to the innovation district and a redeveloped industrial district.'),
+        ('Culture', 'An evening with Medellín founders.'),
     ]),
-    ('Medellín', None, 'The decision', 'Friday', '12 March', [
-        ('Boardroom', 'The decision framework: run your own question through it.'),
-        ('Field study', 'A final site visit, then departures in the afternoon, or fly out Saturday 13 March.'),
+    ('Medellín', 'capital', 'The decision', 'Tuesday', '16 March', [
+        ('Boardroom', 'Structure, tax, residency and getting money out, then the decision framework: run your own question through it.'),
+        ('Field study', 'Final site visits across the city.'),
+        ('Culture', 'Farewell dinner. Departures Wednesday 17 March.'),
     ]),
 ]
 
 def _dcard(lane, title, dow, date, slots):
     cls = ''  # days are by topic; speakers are announced separately
-    by = '<p class="by">Travel day</p>' if title.startswith('Arrival') else '<p class="by">Boardroom · Field study · Culture</p>'
+    by = '<p class="by">Travel day</p>' if title.startswith('Arrival') or title.startswith('Sunday') else '<p class="by">Boardroom · Field study · Culture</p>'
     dl = ''.join(f'<dt>{t}</dt><dd>{html.escape(d)}</dd>' for t, d in slots)
     return f'<article class="dcard{cls}"><span class="dd">{dow} · {date}</span><h4>{title}</h4>{by}<dl>{dl}</dl></article>'
 
 def program_html():
     cols = []
-    for city, label in (('Bogotá', 'Sun 7 to Wed 10 morning'), ('Medellín', 'Wed 10 evening to Fri 12')):
+    for city, label in (('Bogotá', 'Thu 11 to Sun 14 morning'), ('Medellín', 'Sun 14 afternoon to Tue 16')):
         cards = ''.join(_dcard(*d[1:]) for d in PROGRAM if d[0] == city)
         cols.append(f'<div class="itin-col"><h3 class="city-h">{city}<span>{label}</span></h3><div class="days">{cards}</div></div>')
     return (f'<div class="prelim"><b>Preliminary.</b><span>{PRELIM[13:]} Newsletter subscribers get every update first.</span></div>'
@@ -1563,7 +1563,7 @@ def faculty_html():
     {portrait(m, 104)}<span class="tag tag-{m['key']}">{m['seat']} · {m['area']}</span><h3>{m['name']}</h3><p>{m['show']}</p></a>""" for m in MEMBERS) + '</div>'
 
 CITY_GUIDE = [
-    dict(name='Bogotá', photo='towers', days='3 days · Sun 7 to Wed 10 March',
+    dict(name='Bogotá', photo='towers', days='3 days · Thu 11 to Sun 14 March',
          intro='The capital, high on the Andean plateau, where the rules every foreign investor deals with are made.',
          blocks=[
             ('History', 'Founded on 6 August 1538 as Santa Fe de Bogotá, on land of the Muisca people. Capital of the Viceroyalty of New Granada and, since independence, of Colombia. The colonial center, La Candelaria, still sits beside Plaza de Bolívar and the seats of government.'),
@@ -1575,7 +1575,7 @@ CITY_GUIDE = [
                   ('Ciclovía Bogotana, IDRD', 'https://www.idrd.gov.co/ciclovia-bogotana'),
                   ('Banco de la República', 'https://www.banrep.gov.co'),
                   ('Global Deal Record, Colombia', 'https://www.sovereo.com/deal-record/colombia')]),
-    dict(name='Medellín', photo='medellin', days='2 days · Wed 10 evening to Fri 12 March',
+    dict(name='Medellín', photo='medellin', days='2 days · Sun 14 afternoon to Tue 16 March',
          intro="Colombia's second city, in the Aburrá Valley, known as the City of the Eternal Spring for its mild climate year round.",
          blocks=[
             ('History', 'Founded in 1675 in the Aburrá Valley and capital of the department of Antioquia. Long the industrial heart of the country, it rebuilt itself in recent decades around transit, public space and education.'),
@@ -1608,7 +1608,7 @@ def city_guide_html():
 
 EVENT_FAQ = [
     ("When and where is the Investor Lab?",
-     "Six days and five nights in Colombia: arrive in Bogotá on Sunday 7 March 2027, Bogotá through Wednesday morning, then Medellín from Wednesday evening (the move may be Tuesday instead), departing Friday 12 March in the afternoon or Saturday 13 March in the morning, depending on flights. Hotels are confirmed to registered attendees."),
+     "Six days and six nights in Colombia: arrive in Bogotá on Thursday 11 March 2027, Bogotá through Sunday morning, then Medellín from Sunday afternoon, departing Wednesday 17 March. Hotels are confirmed to registered attendees. US daylight saving time starts on 14 March, so from then Colombia is one hour behind New York."),
     ("Is the program final?",
      "No. Everything is preliminary while we put the program together. Dates, cities, sessions and visits may change, and newsletter subscribers hear first."),
     ("Who is it for?",
@@ -1627,7 +1627,7 @@ event_body = f"""
    <div>
     <span class="kicker">Investor Lab 2027<span class="rule"></span>Bogotá · Medellín · Preliminary</span>
     <h1>Two cities. Six days. <em>Solid ground.</em></h1>
-    <p class="lede">A private program in Colombia for an exclusive group of investors placing capital across borders: three days in Bogotá, two in Medellín. Short boardroom briefings, verified field visits and cultural evenings, hosted by Tierra Firme with guest speakers.</p>
+    <p class="lede">A private program in Colombia for an exclusive group of investors placing capital across borders: three days in Bogotá, two in Medellín, 11 to 17 March 2027. See how business really works here, then live the culture: short boardroom briefings, verified field visits and cultural evenings, hosted by Tierra Firme with guest speakers.</p>
     <div class="btn-row" style="margin-top:26px"><a href="#invite" class="btn btn-gold">Get the information sheet</a><a href="#itinerary" class="btn btn-ghost">Preliminary itinerary</a></div>
    </div>
    {itin_card('#invite')}
@@ -1644,7 +1644,7 @@ event_body = f"""
  <div class="container">
   <div class="section-head" style="max-width:none;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap">
    <div><span class="eyebrow">Preliminary itinerary</span><h2 style="margin:0">Bogotá, then Medellín.</h2></div>
-   <p style="margin:0;max-width:52ch">Arrive Sunday in Bogotá. Every day from Monday to Friday follows the same rhythm: a short boardroom briefing, a field study and an evening of culture.</p>
+   <p style="margin:0;max-width:52ch">Arrive Thursday in Bogotá. Each full day follows the same rhythm: the business environment in the morning, the city on the ground in the afternoon, and Colombian culture in the evening. Sunday is for the city and the flight to Medellín.</p>
   </div>
   {program_html()}
  </div>
@@ -1663,7 +1663,7 @@ event_body = f"""
   <div class="format">
    <div><span class="k">Mornings</span><h3>Boardroom briefings</h3><p>Short, focused sessions: the country, property, business and the decision.</p></div>
    <div><span class="k">Afternoons</span><h3>Verified field visits</h3><p>Districts, operators and sites we have checked, in both cities. Places, not units for sale.</p></div>
-   <div><span class="k">Evenings</span><h3>Cultural evenings</h3><p>Colombia beyond the boardroom, with the members and the group.</p></div>
+   <div><span class="k">Evenings</span><h3>Cultural evenings</h3><p>Colombia beyond the boardroom: the old town, the food, the music and the Sunday Ciclovía, with the members and the group.</p></div>
   </div>
  </div>
 </section>
@@ -1693,8 +1693,8 @@ event_body = f"""
    <span class="eyebrow">The details</span>
    <h2>Colombia, March 2027.</h2>
    <dl class="facts">
-    <div><dt>Dates</dt><dd>Arrive Sunday 7 March in Bogotá. Depart Friday 12 March afternoon or Saturday 13 March morning from Medellín</dd></div>
-    <div><dt>Cities</dt><dd>Bogotá, Sunday to Wednesday morning. Medellín, Wednesday evening to Friday. The move may be Tuesday instead</dd></div>
+    <div><dt>Dates</dt><dd>Arrive Thursday 11 March in Bogotá. Depart Wednesday 17 March from Medellín</dd></div>
+    <div><dt>Cities</dt><dd>Bogotá, Thursday to Sunday morning. Medellín, Sunday afternoon to Tuesday</dd></div>
     <div><dt>Group</dt><dd>Exclusive and kept small, so every question gets answered</dd></div>
     <div><dt>Hotels</dt><dd>Upscale hotels in both cities, confirmed to registered attendees</dd></div>
     <div><dt>Airports</dt><dd>Arrive El Dorado, Bogotá (BOG). Depart José María Córdova, Medellín (MDE)</dd></div>
@@ -1742,7 +1742,7 @@ event_body = f"""
 
 event_schema = [
     {"@type": "EducationEvent", "@id": BASE + "/colombia-2027#event", "name": "Tierra Firme Investor Lab 2027, Bogotá and Medellín",
-     "description": "A six-day educational program in Bogotá and Medellín on commercial real estate, business and family capital, and country research for people placing capital across borders.",
+     "description": "A six-day educational program in Bogotá and Medellín on the business environment and culture of Colombia, covering commercial real estate, business and family capital, and country research, for people placing capital across borders.",
      "startDate": EVENT['start'], "endDate": EVENT['end'], "eventStatus": "https://schema.org/EventScheduled",
      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
      "location": [{"@type": "Place", "name": "Bogotá (hotel confirmed to registered attendees)",
@@ -1885,7 +1885,7 @@ PAGES = [
         "thumbnailUrl": BASE + "/media/film-poster-v6.webp", "contentUrl": BASE + "/media/tierra-firme-film-v7.mp4",
         "uploadDate": "2026-11-21", "duration": "PT3M41S", "inLanguage": "en", "publisher": {"@id": BASE + "/#org"}}], None, 'twilight'),
     ('colombia-2027.html', 'Investor Lab 2027: Bogotá and Medellín | Tierra Firme',
-     'Preliminary: six days in Bogotá and Medellín, 7 to 12 March 2027, for an exclusive group of investors. Property, business capital and country research.',
+     'Preliminary: six days in Bogotá and Medellín, 11 to 17 March 2027, for an exclusive group of investors. The business environment and the culture of Colombia.',
      event_body, event_schema, [('', 'Home'), ('colombia-2027.html', 'Colombia 2027')], 'downtown'),
     ('credits.html', 'Photo Credits | Tierra Firme', 'Credits and licenses for the photographs used on the Tierra Firme site.',
      credits_body, [], [('', 'Home'), ('credits.html', 'Photo credits')], None),
@@ -2064,7 +2064,7 @@ llms = f"""# Tierra Firme
 - Todd Allyn, The Country (research): leads Tierra Firme research. Founding Director of Sovereo Intelligence Research (https://www.sovereo.com), whose Global Deal Record (https://www.sovereo.com/deal-record) has tracked US$46.0 billion in business deals so far, including US$3.84 billion in Colombia (Sovereo Desk, The Global Deal Record). Professor of economics and decision science for over 24 years. Bogotá.
 
 ## Event
-- [Tierra Firme Investor Lab 2027]({BASE}/colombia-2027): preliminary. 6 days, 5 nights, 7 to 12 March 2027: 3 days in Bogotá, 2 in Medellín. Exclusive group. Short boardroom briefings, verified field visits, cultural evenings. Education, not advice.
+- [Tierra Firme Investor Lab 2027]({BASE}/colombia-2027): preliminary. 6 days, 6 nights, 11 to 17 March 2027: 3 days in Bogotá, 2 in Medellín, departures 17 March. Exclusive group. Short boardroom briefings, verified field visits, cultural evenings. Education, not advice.
 
 ## Pages
 - [Home]({BASE}/): what Tierra Firme is, the three lanes, the framework and FAQ.
